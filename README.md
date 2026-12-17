@@ -9,16 +9,15 @@ Bu proje, **Bursa Teknik Üniversitesi Bilgisayar Mühendisliği Bölümü** *Al
 Program açıldığında mühendisin adı ve laboratuvar sicil numarası alınır. Ardından sunulan menüden seçilen her deney, 8 farklı malzeme için ayrı ayrı hesaplanır ve **"Deney Tutanağı"** formatında listelenir. Her deney sonunda en yüksek ve en düşük sonucu veren malzeme ayrıca raporlanır.
 
 ### Desteklenen Deneyler
-1. **Isı Miktarı Deneyi:** $Q = m \cdot c \cdot \Delta T$
-2. **Sıcaklık Değişimi Deneyi:** $\Delta T = \frac{Q}{m \cdot c}$
-3. **Kütle Ölçüm Deneyi:** $m = \rho \cdot V$
-4. **Isı Sığası Deneyi:** $C = \rho \cdot V \cdot c$
-5. **Boyca Uzama Deneyi:** $\Delta L = L_0 \cdot \alpha \cdot \Delta T$ (mm ve 6 ondalıklı m cinsinden)
-6. **Hacimce Genleşme Deneyi:** $\Delta V = V_0 \cdot (3\alpha) \cdot \Delta T$ ($\text{cm}^3$ cinsinden)
-7. **Isı İletimi Deneyi (Fourier Yasası):** $P = \frac{k \cdot A \cdot (T_1 - T_2)}{d}$
-8. **Isıtıcı Süresi Deneyi:** $t = \frac{m \cdot c \cdot \Delta T}{P}$ (saniye ve `dk:sn` formatında)
-9. **Isıl Denge (Kalorimetre) Deneyi:** $T_{\text{son}} = \frac{m_1 \cdot c \cdot T_1 + m_2 \cdot c_{\text{su}} \cdot T_2}{m_1 \cdot c + m_2 \cdot c_{\text{su}}}$
-
+1. **Isı Miktarı Deneyi:** 
+2. **Sıcaklık Değişimi Deneyi:** 
+3. **Kütle Ölçüm Deneyi:** 
+4. **Isı Sığası Deneyi:** 
+5. **Boyca Uzama Deneyi:** 
+6. **Hacimce Genleşme Deneyi:** 
+7. **Isı İletimi Deneyi (Fourier Yasası):** 
+8. **Isıtıcı Süresi Deneyi:** 
+9. **Isıl Denge (Kalorimetre) Deneyi:**
 ---
 
 ## Kullanılan Malzeme Verileri
