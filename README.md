@@ -9,15 +9,15 @@ Bu proje, **Bursa Teknik Üniversitesi Bilgisayar Mühendisliği Bölümü** *Al
 Program açıldığında mühendisin adı ve laboratuvar sicil numarası alınır. Ardından sunulan menüden seçilen her deney, 8 farklı malzeme için ayrı ayrı hesaplanır ve **"Deney Tutanağı"** formatında listelenir. Her deney sonunda en yüksek ve en düşük sonucu veren malzeme ayrıca raporlanır.
 
 ### Desteklenen Deneyler
-1. **Isı Miktarı Deneyi:** 
-2. **Sıcaklık Değişimi Deneyi:** 
-3. **Kütle Ölçüm Deneyi:** 
-4. **Isı Sığası Deneyi:** 
-5. **Boyca Uzama Deneyi:** 
-6. **Hacimce Genleşme Deneyi:** 
-7. **Isı İletimi Deneyi (Fourier Yasası):** 
-8. **Isıtıcı Süresi Deneyi:** 
-9. **Isıl Denge (Kalorimetre) Deneyi:**
+1. **Isı Miktarı Deneyi** 
+2. **Sıcaklık Değişimi Deneyi** 
+3. **Kütle Ölçüm Deneyi** 
+4. **Isı Sığası Deneyi** 
+5. **Boyca Uzama Deneyi** 
+6. **Hacimce Genleşme Deneyi** 
+7. **Isı İletimi Deneyi (Fourier Yasası)** 
+8. **Isıtıcı Süresi Deneyi** 
+9. **Isıl Denge (Kalorimetre) Deneyi**
 ---
 
 ## Kullanılan Malzeme Verileri
