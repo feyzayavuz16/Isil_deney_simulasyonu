@@ -50,10 +50,4 @@ Simülasyonda oda sıcaklığı yaklaşık değerleriyle aşağıdaki 8 malzeme 
 
 ---
 
-## Derleme ve Çalıştırma
 
-Projeyi derlemek ve çalıştırmak için terminalde şu komutları kullanabilirsiniz:
-
-```bash
-gcc avp_projesi.c -o simulasyon
-./simulasyon
